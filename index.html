@@ -378,7 +378,7 @@ section{display:grid;gap:16px;min-width:0}
   </header>
 
   <nav class="toc" aria-label="Secciones">
-    <a href="#dias">Días</a><a href="#mapas">Mapas</a><a href="#gastos-reales">Gastos reales</a><a href="#presupuesto">Presupuesto</a><a href="#pendientes">Pendientes</a><a href="#explorar">Explorar</a><a href="#logistica">Logística</a>
+    <a href="#dias">Días</a><a href="#mapas">Mapas</a><a href="#gastos-reales">Gastos reales</a><a href="#tarjetas">Tarjetas</a><a href="#presupuesto">Presupuesto</a><a href="#pendientes">Pendientes</a><a href="#explorar">Explorar</a><a href="#logistica">Logística</a>
   </nav>
 
   <section id="dias">
@@ -398,7 +398,7 @@ section{display:grid;gap:16px;min-width:0}
   </section>
 
   <section id="gastos-reales">
-    <div class="sec-head"><h2>Gastos reales · 17–19 noviembre</h2><p>Registrados por Pablo y Dome hasta el 19 nov 2026. USD, para ambos. Separa cargos de hotel de consumos.</p></div>
+    <div class="sec-head"><h2>Gastos reales · 17–19 noviembre</h2><p>Registro manual hasta el 19 nov 2026. USD, para ambos. Los movimientos posteriores y reversos están en el panel de tarjetas actualizado al 27 nov.</p></div>
     <div class="box"><table class="sum"><thead><tr><th>Concepto</th><th>USD</th></tr></thead><tbody>
       <tr class="grp"><td colspan="2">Martes 17 noviembre</td></tr>
       <tr><td>In-N-Out (efectivo)</td><td>$16,31</td></tr>
@@ -420,7 +420,7 @@ section{display:grid;gap:16px;min-width:0}
       <tr><td>Uber North → Bellagio (Mastercard)</td><td>$29,22</td></tr>
       <tr><td>Casino (efectivo)</td><td>$3,00</td></tr>
       <tr class="tot"><td>Total miércoles</td><td>$485,96</td></tr>
-      <tr class="grp"><td colspan="2">Jueves 19 noviembre · todos Visa</td></tr>
+      <tr class="grp"><td colspan="2">Jueves 19 noviembre · Visa y Mastercard</td></tr>
       <tr><td>Ross (Visa, compras)</td><td>$356,36</td></tr>
       <tr><td>American Eagle (Visa, compras)</td><td>$241,47</td></tr>
       <tr><td>Shake Shack (Visa, comida)</td><td>$33,56</td></tr>
@@ -430,7 +430,7 @@ section{display:grid;gap:16px;min-width:0}
       <tr><td>Puma (Visa, compras)</td><td>$60,69</td></tr>
       <tr><td>Puma (Visa, compras)</td><td>$50,87</td></tr>
       <tr><td>Sprite (Visa, bebida)</td><td>$10,00</td></tr>
-      <tr><td>Uber (Visa, transporte)</td><td>$31,99</td></tr>
+      <tr><td>Uber (Mastercard, transporte)</td><td>$31,99</td></tr>
       <tr class="tot"><td>Total jueves</td><td>$1.215,14</td></tr>
       <tr class="tot"><td>Total registrado 17–19 nov</td><td>$3.507,03</td></tr>
       <tr><td>Total excluyendo cargo Caesars</td><td>$1.801,76</td></tr><tr><td>Garantía Caesars reembolsable (no gasto definitivo)</td><td>−$400,00</td></tr><tr class="tot"><td>Gasto neto estimado tras devolución de garantía</td><td>$3.107,03</td></tr>
@@ -439,35 +439,105 @@ section{display:grid;gap:16px;min-width:0}
       <tr><td>Hotel (cargo Visa, incluye garantía reembolsable $400)</td><td>$1.705,27</td></tr>
       <tr><td>Compras y tiendas (17–19 nov)</td><td>$1.484,81</td></tr>
       <tr><td>Comidas y bebidas (17–19 nov)</td><td>$195,73</td></tr>
-      <tr><td>Uber ×3 (2 Mastercard, 1 Visa)</td><td>$83,87</td></tr>
+      <tr><td>Uber ×3 (Mastercard)</td><td>$83,87</td></tr>
       <tr><td>Otros (propina, FedEx, O, casino)</td><td>$37,35</td></tr>
       <tr class="tot"><td>Total</td><td>$3.507,03</td></tr>
     </tbody></table></div>
     <article class="alert" style="--c:var(--gold)"><h3>Conciliación pendiente de Caesars</h3><p>El usuario confirmó garantía reembolsable de <b>$400</b> dentro del cargo Visa de <b>$1.705,27</b>. Costo neto estimado del saldo Caesars <b>$1.305,27</b>, frente a $1.305,35 presupuestados: $0,08 menos. <b>La devolución sigue pendiente</b> y puede tardar según el emisor. Confirmar también si los resort fees se cobran aparte.</p></article>
-    <article class="alert" style="--c:var(--gold)"><h3>Compras no presupuestadas</h3><p>Ya hay $1.484,81 de compras en tres días. El presupuesto original de viaje excluía compras, por lo que deben seguirse como bolsa adicional, sin sumarlas dos veces a comidas u hotel. Los dos primeros Uber ($51,88) fueron pagados con Mastercard; el Uber del jueves ($31,99) con Visa. Medio de pago sin especificar no significa efectivo.</p></article>
+    <article class="alert" style="--c:var(--gold)"><h3>Compras no presupuestadas</h3><p>Ya hay $1.484,81 de compras en tres días. El presupuesto original de viaje excluía compras, por lo que deben seguirse como bolsa adicional, sin sumarlas dos veces a comidas u hotel. Los dos primeros Uber ($51,88) fueron pagados con Mastercard; el Uber del jueves ($31,99) también con Mastercard. Medio de pago sin especificar no significa efectivo.</p></article>
     <p style="color:var(--muted);font-size:12px">Esta sección es un registro histórico de pagos reales. Los $400 de Caesars son garantía reembolsable confirmada por el usuario, por lo que el gasto neto estimado es $3.107,03; hasta la devolución, los medios de pago reflejan $3.507,03 de movimientos. El presupuesto proyectado de abajo sigue siendo una estimación y no descuenta automáticamente estos pagos para evitar doble contabilización.</p>
   </section>
 
   <section id="tarjetas">
-    <div class="sec-head"><h2>Dashboard de tarjetas · Outlook</h2><p>Conciliación de notificaciones recibidas del 17 al 20 nov 2026. No equivale al saldo bancario ni al pago mínimo o total del estado de cuenta.</p></div>
-    <div class="box"><table class="sum"><thead><tr><th>Tarjeta y alcance</th><th>USD</th></tr></thead><tbody>
-      <tr><td>Visa Infinite Pichincha · cargos notificados 17–19 nov (incluye Caesars $1.705,27)</td><td>$3.215,09</td></tr>
-      <tr><td>Visa Infinite Pichincha · 20 nov: PetSmart $30,70 + Walmart $812,65</td><td>$843,35</td></tr>
-      <tr class="tot"><td>Visa · consumos notificados 17–20 nov</td><td>$4.058,44</td></tr>
-      <tr><td>Mastercard Produbanco · Uber 17, 18 y 19 nov, importes finales según recibos y reversos</td><td>$83,87</td></tr>
-      <tr><td>Mastercard XXX0648 · Apple iCloud 19 nov</td><td>$9,99</td></tr>
-      <tr><td>Mastercard XXX8098 · 20 nov Uber pending $29,51 + $49,04</td><td>$78,55</td></tr>
-      <tr><td>Mastercard XXX8098 · Uber One 20 nov (dos avisos iguales, contar una sola vez provisionalmente)</td><td>$9,99</td></tr>
-      <tr class="tot"><td>Mastercard · consumos identificados, parte provisional</td><td>$182,40</td></tr>
-      <tr class="tot"><td>Visa + Mastercard · notificaciones identificadas</td><td>$4.240,84</td></tr>
-      <tr><td>Garantía de Caesars pendiente de devolución, incluida en Visa</td><td>−$400,00</td></tr>
-      <tr class="tot"><td>Exposición estimada tras devolución de garantía</td><td>$3.840,84</td></tr>
+    <div class="sec-head"><h2>Tarjetas · conciliación al 27 noviembre 2026</h2><p>Notificaciones de Outlook y pagos confirmados. Importes en USD. Fecha y hora tal como las informa el banco (pueden diferir del día local del viaje). Incluye movimientos del 16 al 27 de noviembre.</p></div>
+    <div class="box"><table class="sum"><thead><tr><th>Consumos y reversos identificados</th><th>USD</th></tr></thead><tbody>
+<tr><td>Visa · cargos notificados</td><td>$5.306,32</td></tr><tr><td>Mastercard · neto aritmético de avisos, conserva ambos Uber One</td><td>$332,97</td></tr><tr><td>Mastercard · escenario con un solo aviso Uber One y su reverso</td><td>$322,98</td></tr><tr><td>Diners · cargos notificados</td><td>$343,34</td></tr></tbody></table></div>
+    <article class="alert" style="--c:var(--gold)"><h3>Saldo bancario pendiente de conciliar</h3><p>Estos importes son movimientos, no el saldo del próximo corte. Mastercard queda entre <b>$322,98 y $332,97</b> según si los dos avisos Uber One corresponden a uno o dos cargos. Se identificó un reverso de $9,99. Los avisos Uber PENDING siguen sujetos a liquidación. Apple, consumos posteriores al regreso y el traslado del 16 nov están incluidos en tarjetas; no se atribuyen automáticamente al viaje. No sumar este panel al registro manual: comparten movimientos.</p></article>
+    <div class="sec-head"><h3>Pagos del 27 de noviembre</h3><p>Comprobantes de Produbanco con descripción «Pago Noviembre». Cada par enviado/recibido se cuenta como un solo pago.</p></div>
+    <div class="box"><table class="sum"><thead><tr><th>Pago confirmado</th><th>USD</th></tr></thead><tbody>
+<tr><td>Visa Pichincha · 15:42</td><td>$1.488,08</td></tr><tr><td>Diners · 15:43</td><td>$1.275,97</td></tr><tr><td>Total de pagos únicos</td><td>$2.764,05</td></tr></tbody></table></div>
+    <p>Visa y Diners: pago de noviembre informado como realizado por el usuario y respaldado por comprobantes. No se descuentan estos pagos del subtotal de consumos posteriores al corte sin conocer su imputación. Mastercard: último corte de <b>$772,77</b>, vencimiento <b>2 diciembre</b>, según seguimiento previo; pago no confirmado. El usuario indicó que faltan aproximadamente <b>$85</b> para completar el corte: es dinero por reunir, no un nuevo consumo ni un saldo bancario verificado.</p>
+    <div class="sec-head"><h3>Garantías y próximos pendientes</h3></div>
+    <div class="box"><table class="sum"><thead><tr><th>Concepto</th><th>Estado</th></tr></thead><tbody>
+      <tr><td>Caesars · garantía $400 dentro del cargo de $1.705,27</td><td>Devolución no confirmada</td></tr>
+      <tr><td>Hampton · cargo Visa $834,47 del 22 nov</td><td>Desglosar alojamiento y garantía con factura final</td></tr>
+      <tr><td>Hampton · recibo final recibido por correo el 25 nov</td><td>Pendiente revisar adjunto y liberación bancaria</td></tr>
+      <tr><td>Diners · Attenza 16 nov: $191,67 + $151,67</td><td>$343,34 posteriores al corte; verificar liquidación y diferidos</td></tr>
+      <tr><td>Diners de Dome · reclamo previo $50,60</td><td>Separado del gasto del viaje; sin resolución confirmada</td></tr>
     </tbody></table></div>
-    <article class="alert" style="--c:var(--gold)"><h3>Importante: saldo por pagar no verificado</h3><p>Las notificaciones no incluyen saldos previos, pagos, fecha de corte, cuotas ni cargos contabilizados. No se puede afirmar cuánto se debe al banco. Los cargos Uber *PENDING de $29,51 y $49,04 pueden ajustarse. Dos avisos idénticos de Uber One por $9,99 requieren confirmar si son un único cargo. La compra BOSS aparece como $172,32 en Outlook, un centavo menos que el registro manual. El Uber del jueves $31,99 aparece en Produbanco como autorización $32,95 con reverso $0,96, no como Visa: corregir medio de pago en la conciliación final. No sumar este panel al registro de gastos de viaje: se superponen.</p></article>
+    <p>Las garantías no se descuentan como devoluciones recibidas. No se infiere el importe de la garantía Hampton comparando el cargo con el presupuesto. Faltan los estados de cuenta definitivos, las cuotas vigentes y la aplicación de pagos para cerrar deuda y gasto neto.</p>
+    <details class="fold"><summary><span class="ft">Detalle de cargos y reversos</span><span class="fs">16–27 noviembre · Outlook</span></summary><div class="fold-b"><div class="box"><table class="sum"><thead><tr><th>Fecha, tarjeta y establecimiento</th><th>USD</th></tr></thead><tbody>
+<tr><td>16/Noviembre/2026 16:15 · Mastercard · PTP - DL -DIDI RIDE</td><td>$1,78</td></tr>
+<tr><td>2026-11-16 21:47 · Diners · ATTENZA DF ECUADOR S</td><td>$191,67</td></tr>
+<tr><td>2026-11-16 21:51 · Diners · ATTENZA DF ECUADOR S</td><td>$151,67</td></tr>
+<tr><td>16/Noviembre/2026 21:58 · Mastercard · QUIPORT SALA VIP IN</td><td>$1,00</td></tr>
+<tr><td>11/17/2026 14:39 · Mastercard · UBER  PENDING</td><td>$23,07</td></tr>
+<tr><td>2026-11-17 19:05 · Visa · CAESARS HOTEL &amp; CASI</td><td>$1.705,27</td></tr>
+<tr><td>11/18/2026 01:39 · Mastercard · UBER TRIP · reverso</td><td>$-0,41</td></tr>
+<tr><td>2026-11-18 19:59 · Visa · AEROPOSTALE 1136</td><td>$124,00</td></tr>
+<tr><td>2026-11-18 20:43 · Visa · Hugo Boss Las Vegas</td><td>$172,32</td></tr>
+<tr><td>2026-11-18 21:01 · Visa · THE PUMA OUTLET STOR</td><td>$30,35</td></tr>
+<tr><td>11/18/2026 21:04 · Mastercard · UBER  PENDING</td><td>$30,10</td></tr>
+<tr><td>11/19/2026 02:24 · Mastercard · APPLE.COM/BILL</td><td>$9,99</td></tr>
+<tr><td>11/19/2026 08:04 · Mastercard · UBER TRIP · reverso</td><td>$-0,88</td></tr>
+<tr><td>2026-11-19 16:50 · Visa · ROSS STORES Ñ679</td><td>$356,36</td></tr>
+<tr><td>2026-11-19 19:24 · Visa · American Eagle Outfi</td><td>$241,47</td></tr>
+<tr><td>2026-11-19 19:37 · Visa · SQ SHAKE SHACK</td><td>$33,56</td></tr>
+<tr><td>2026-11-19 20:28 · Visa · Skechers Store 114</td><td>$276,31</td></tr>
+<tr><td>2026-11-19 21:05 · Visa · GAP OUTLET US 7709</td><td>$110,49</td></tr>
+<tr><td>2026-11-19 21:39 · Visa · Las Vegas Premium Ou</td><td>$43,40</td></tr>
+<tr><td>2026-11-19 21:59 · Visa · THE PUMA OUTLET STOR</td><td>$60,69</td></tr>
+<tr><td>2026-11-19 22:14 · Visa · THE PUMA OUTLET STOR</td><td>$50,87</td></tr>
+<tr><td>11/19/2026 22:23 · Mastercard · UBER  PENDING</td><td>$32,95</td></tr>
+<tr><td>2026-11-19 22:23 · Visa · COCA COLA LAS VEGAS</td><td>$10,00</td></tr>
+<tr><td>11/20/2026 09:23 · Mastercard · UBER TRIP · reverso</td><td>$-0,96</td></tr>
+<tr><td>11/20/2026 13:50 · Mastercard · UBER  PENDING</td><td>$29,51</td></tr>
+<tr><td>11/20/2026 13:56 · Mastercard · UBER ONE MEMBERSHI · conciliación pendiente</td><td>$9,99</td></tr>
+<tr><td>11/20/2026 13:56 · Mastercard · UBER ONE MEMBERSHI · conciliación pendiente</td><td>$9,99</td></tr>
+<tr><td>2026-11-20 15:13 · Visa · PETSMART Ñ 1394</td><td>$30,70</td></tr>
+<tr><td>2026-11-20 18:49 · Visa · WAL-MART Ñ1560</td><td>$812,65</td></tr>
+<tr><td>11/20/2026 18:56 · Mastercard · UBER  PENDING</td><td>$49,04</td></tr>
+<tr><td>11/20/2026 19:57 · Mastercard · UBER ONE MEMBERSHI · reverso · conciliación pendiente</td><td>$-9,99</td></tr>
+<tr><td>2026-11-20 22:49 · Visa · F1 LAS VEGAS (FOOD)</td><td>$12,44</td></tr>
+<tr><td>2026-11-20 22:56 · Visa · F1 LAS VEGAS (FOOD)</td><td>$25,92</td></tr>
+<tr><td>11/21/2026 00:50 · Mastercard · UBER TRIP · reverso</td><td>$-0,86</td></tr>
+<tr><td>11/21/2026 05:56 · Mastercard · UBER TRIP · reverso</td><td>$-1,43</td></tr>
+<tr><td>2026-11-22 02:44 · Visa · SPHERE-CONCESSIONS S</td><td>$18,42</td></tr>
+<tr><td>11/22/2026 11:16 · Mastercard · UBER  PENDING</td><td>$37,75</td></tr>
+<tr><td>2026-11-22 11:50 · Visa · HAMPTON INN LAX</td><td>$834,47</td></tr>
+<tr><td>11/22/2026 17:08 · Mastercard · UBER  PENDING</td><td>$7,01</td></tr>
+<tr><td>2026-11-22 17:37 · Visa · Raising Cane&#x27;s 1214</td><td>$23,02</td></tr>
+<tr><td>11/22/2026 19:00 · Mastercard · INTUIT DOME LAC APP</td><td>$5,00</td></tr>
+<tr><td>11/22/2026 19:00 · Mastercard · INTUIT DOME LAC APP · reverso</td><td>$-5,00</td></tr>
+<tr><td>2026-11-22 19:10 · Visa · INTUIT DOME (PDS)</td><td>$143,32</td></tr>
+<tr><td>2026-11-22 21:16 · Visa · SQ INTUIT DOME F&amp;B</td><td>$8,03</td></tr>
+<tr><td>11/22/2026 22:16 · Mastercard · UBER TRIP</td><td>$0,20</td></tr>
+<tr><td>11/23/2026 04:08 · Mastercard · UBER TRIP · reverso</td><td>$-0,19</td></tr>
+<tr><td>2026-11-23 11:27 · Visa · LA-TRANSIT AVIATION</td><td>$3,75</td></tr>
+<tr><td>2026-11-23 11:28 · Visa · LA-TRANSIT AVIATION</td><td>$3,75</td></tr>
+<tr><td>2026-11-23 22:56 · Visa · DLR HARBOUR GALLEY</td><td>$26,04</td></tr>
+<tr><td>11/24/2026 02:05 · Mastercard · UBER  PENDING</td><td>$53,57</td></tr>
+<tr><td>11/24/2026 02:06 · Mastercard · UBER  PENDING</td><td>$57,96</td></tr>
+<tr><td>11/24/2026 02:10 · Mastercard · UBER  PENDING · reverso</td><td>$-57,96</td></tr>
+<tr><td>11/24/2026 02:18 · Mastercard · UBER  PENDING · reverso</td><td>$-53,57</td></tr>
+<tr><td>2026-11-24 11:04 · Visa · GIGSKY INC</td><td>$4,89</td></tr>
+<tr><td>2026-11-24 12:17 · Visa · LA-TRANSIT AVIATION</td><td>$1,75</td></tr>
+<tr><td>2026-11-24 12:19 · Visa · LA-TRANSIT AVIATION</td><td>$1,75</td></tr>
+<tr><td>2026-11-24 19:08 · Visa · USH CARNIVAL GAMES</td><td>$6,06</td></tr>
+<tr><td>2026-11-24 21:24 · Visa · THREE BROOMSTICKS</td><td>$63,72</td></tr>
+<tr><td>2026-11-25 00:09 · Visa · USH UNIVERSL STDIO S</td><td>$39,69</td></tr>
+<tr><td>11/25/2026 00:37 · Mastercard · UBER  PENDING</td><td>$70,34</td></tr>
+<tr><td>11/25/2026 11:38 · Mastercard · UBER TRIP · reverso</td><td>$-0,19</td></tr>
+<tr><td>2026-11-25 15:08 · Visa · MCDONALD&#x27;S F31491</td><td>$30,86</td></tr>
+<tr><td>25/Noviembre/2026 22:59 · Mastercard · SUBWAY</td><td>$6,75</td></tr>
+<tr><td>26/Noviembre/2026 19:06 · Mastercard · TABLITA DEL TARTARO</td><td>$25,97</td></tr>
+<tr><td>11/27/2026 13:00 · Mastercard · DLCUBER RIDES</td><td>$2,44</td></tr>
+</tbody></table></div></div></details>
+    <p style="color:var(--muted);font-size:12px">Fuente: avisos de consumo, reversos y comprobantes recibidos en Outlook; seguimiento del usuario del 27 nov. No se publican mensajes completos, referencias bancarias, identificaciones ni enlaces privados al correo.</p>
   </section>
 
   <section id="presupuesto">
-    <div class="sec-head"><h2>Presupuesto</h2><p id="sum-sub">Para los dos y 4 de 9 opcionales.</p></div>
+    <div class="sec-head"><h2>Presupuesto original · referencia</h2><p id="sum-sub">Para los dos y 4 de 9 opcionales.</p></div>
   <div class="controls" aria-label="Ajustes del presupuesto">
     <div class="checks">
       <label class="check"><input type="checkbox" id="x-night"> Noche extra en el Hampton (21 nov)</label>
@@ -782,7 +852,7 @@ function U(p){ return __IMG[p] || p; }
 {h:"22:30", t:"Prepararse para Backstreet Boys", d:"Verificar acceso independiente al afterparty y ubicación exacta en boleto", paid:1, fixed:1},
 {h:"23:30", t:"Backstreet Boys, afterparty F1", d:"Show del paquete comprado; confirmar condiciones de entrada y hora de finalización", paid:1, fixed:1},
 {h:"00:45", t:"SALIDA ANTICIPADA sugerida hacia equipaje y FlixBus", d:"Salir del afterparty alrededor de las 00:30–00:45 para disponer de margen. Si las maletas están en Venetian/Palazzo y permiten retiro nocturno, evitar el regreso a Caesars; si no, calcular caminata adicional. No está garantizada la conexión", w:1},
-{h:"01:15", t:"Recoger equipaje y Uber desde el hotel autorizado a FlixBus", d:"Dirigirse al rideshare oficial del hotel; destino 4047 Ponderosa Way, llegar idealmente 02:00–02:10. Vigilar cierres y demoras",, car:60, k:"transporte", w:1},
+{h:"01:15", t:"Recoger equipaje y Uber desde el hotel autorizado a FlixBus", d:"Dirigirse al rideshare oficial del hotel; destino 4047 Ponderosa Way, llegar idealmente 02:00–02:10. Vigilar cierres y demoras", car:60, k:"transporte", w:1},
 {h:"02:30", t:"FlixBus a Los Ángeles", d:"Salida reservada. Llegar con antelación suficiente; es una conexión de riesgo después de Backstreet Boys", paid:1, fixed:1}
     ]},
     {n:"6", date:"dom 22 nov", title:"Llegada a LA y Three Days Grace", base:"Los Ángeles · Inglewood", c:"--la", stamp:"guitar", word:"3DG", photos:["intuit","olvera","gcm"], stay:"Hampton by Hilton · noche 1 de 3", room:0, items:[
