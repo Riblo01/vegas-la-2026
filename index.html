@@ -348,12 +348,41 @@ section{display:grid;gap:16px;min-width:0}
 .share{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .credits{font-size:12px;color:var(--muted);columns:2 280px;margin:0;padding-left:18px}
 @media (prefers-reduced-motion:no-preference){.stamp{transition:transform .2s}.day:hover .stamp{transform:rotate(0deg)}}
+#proximo-corte .tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+#proximo-corte .tile b{font-size:clamp(17px,2vw,23px);overflow-wrap:anywhere}
+#proximo-corte .sum{min-width:580px}
 </style>
 </head>
 <body>
 
 
 <div class="wrap">
+
+
+  <section id="proximo-corte" class="box" style="border:2px solid var(--gold);padding:clamp(16px,3vw,30px);margin:0 0 24px">
+    <div class="eyebrow">Tarjetas · actualizado 27 noviembre 2026</div>
+    <div class="sec-head"><h2>Lo pendiente para diciembre</h2><p>Proyección de los próximos cortes alrededor del 15–18 de diciembre, con los correos disponibles hasta hoy. Incluye consumos fuera del viaje y cuotas vigentes. No es todavía el total facturado de diciembre.</p></div>
+    <div class="tiles">
+      <div class="tile"><span class="eyebrow">Próximo corte · identificado</span><b>$6.294,53–6.304,52</b><small>Consumos pendientes de facturar + cuotas mensuales previstas.</small></div>
+      <div class="tile"><span class="eyebrow">Corte actual sin pago confirmado</span><b>$772,77</b><small>Mastercard · vence 2 diciembre. No equivale a los ~$85 que faltan por reunir.</small></div>
+      <div class="tile"><span class="eyebrow">Total por cubrir · identificado</span><b>$7.067,30–7.077,29</b><small>Próximo corte + Mastercard actual, si aún no se ha pagado. Antes de nuevos cargos, impuestos y devoluciones por confirmar.</small></div>
+    </div>
+    <div style="overflow-x:auto"><table class="sum"><thead><tr><th>Tarjeta</th><th>Consumos sin facturar identificados</th><th>Cuota prevista</th><th>Próximo corte estimado</th></tr></thead><tbody>
+      <tr><td><b>Visa Pichincha</b></td><td>$5.306,32</td><td>$0,00</td><td><b>$5.306,32</b></td></tr>
+      <tr><td><b>Mastercard Produbanco</b></td><td>$484,63–494,62</td><td>$110,73</td><td><b>$595,36–605,35</b></td></tr>
+      <tr><td><b>Diners Club</b></td><td>$349,33</td><td>$43,52</td><td><b>$392,85</b></td></tr>
+      <tr class="tot"><td>Total próximo corte identificado</td><td>$6.140,28–6.150,27</td><td>$154,25</td><td>$6.294,53–6.304,52</td></tr>
+    </tbody></table></div>
+    <details class="fold"><summary><span class="ft">Desglose y cálculo por tarjeta</span></summary><div class="fold-b">
+      <h3>Visa · $5.306,32</h3><p>32 avisos de cargos del 17 al 25 nov. Incluye Caesars $1.705,27 y Hampton $834,47. El estado emitido el <b>18 nov</b> solo factura las cuatro entradas de octubre ($1.482,20) y cargos por $5,88: total <b>$1.488,08, pagado el 27 nov</b>. Los cargos del viaje del 17–18 nov no figuran en ese detalle; se mantienen para conciliación del siguiente corte aunque su fecha de compra sea anterior al cierre. No hay diferidos vigentes en ese PDF.</p>
+      <h3>Mastercard · $595,36–605,35</h3><p>Neto de avisos del 16–27 nov: $322,98–332,97. Se añaden <b>$161,65</b> no incluidos en el estado emitido el 13 nov: Uber Eats $17,18 + $7,34; Freshii $17,74; Raymi $68,02; ChatGPT $20,00; San Honoré $7,69; Los Pollos $16,00; Megamaxi $7,68. Cuotas previstas: <b>Zurich $49,98 (6/12)</b> y <b>LG $60,75 (5/12)</b>. El rango de $9,99 corresponde a los dos avisos Uber One y un reverso; pendiente verificar si hubo uno o dos cargos. Los $772,77 del corte anterior se muestran aparte.</p>
+      <h3>Diners · $392,85</h3><p>Attenza del 16 nov: $191,67 + $151,67 = $343,34. Se añaden dos avisos Deuna del 14 nov, $3,00 + $2,99, que no aparecen en el detalle del corte del 15 nov. Cuota prevista de Comisariato de las Mascotas: <b>$43,52 (2/3)</b>. El corte anterior de <b>$1.275,97 fue pagado el 27 nov</b>. La cuota de diciembre es una proyección de la cuota anterior, sujeta al redondeo del banco.</p>
+      <h3>Diferidos futuros, sin duplicarlos</h3><p>Capital diferido pendiente en los últimos estados: Mastercard <b>$835,87</b> y Diners <b>$87,06</b>. En el próximo corte solo se suman las cuotas previstas de $110,73 y $43,52, no todo el capital futuro.</p>
+    </div></details>
+    <p><b>Pendiente de liquidación:</b> impuestos y comisiones aún no notificados, posibles ajustes de Uber, nuevos movimientos hasta el cierre y devolución de garantías. Los $400 de Caesars y la garantía de Hampton no se descuentan hasta confirmarse. El reclamo separado de Diners de Dome por $50,60 no tiene imputación verificada y no se suma a estos totales.</p>
+    <p style="color:var(--muted);font-size:12px">Fuentes: PDF de Visa emitido 18 nov, Mastercard 13 nov y Diners 15 nov; avisos de consumo y reverso; comprobantes de pago del 27 nov. El 15–18 dic corresponde al cierre esperado, no a una fecha de vencimiento confirmada. Fechas de pago del próximo corte pendientes de emisión. Las proyecciones no descuentan dos veces los pagos de noviembre.</p>
+    <a class="lnk" href="#tarjetas">Ver detalle de avisos y pagos ↓</a>
+  </section>
 
   <header class="ticket" aria-label="Resumen del viaje">
     <div class="ticket-main">
@@ -369,7 +398,7 @@ section{display:grid;gap:16px;min-width:0}
       <div class="clock" aria-live="off"><span>Ahora en Quito <b id="clk-q">10:23</b></span><span>En Las Vegas y Los Ángeles <b id="clk-pt">08:23</b></span><span>En el viaje: <b>Vegas/LA = Quito − 3 h</b> · Atlanta = Quito</span></div>
     </div>
     <div class="ticket-stub" aria-live="polite">
-      <div class="eyebrow">Falta pagar, los dos</div>
+      <div class="eyebrow">Presupuesto original del viaje</div>
       <div class="stub-total" id="t-pp">$4.616</div>
       <div class="stub-sub" id="t-two">Cada uno: $2.308</div>
       <div class="stub-sub" id="t-split">Comprar antes $74 · gastar allá $4.542</div>
@@ -378,7 +407,7 @@ section{display:grid;gap:16px;min-width:0}
   </header>
 
   <nav class="toc" aria-label="Secciones">
-    <a href="#dias">Días</a><a href="#mapas">Mapas</a><a href="#gastos-reales">Gastos reales</a><a href="#tarjetas">Tarjetas</a><a href="#presupuesto">Presupuesto</a><a href="#pendientes">Pendientes</a><a href="#explorar">Explorar</a><a href="#logistica">Logística</a>
+    <a href="#proximo-corte">Próximo corte</a><a href="#dias">Días</a><a href="#mapas">Mapas</a><a href="#gastos-reales">Gastos reales</a><a href="#tarjetas">Tarjetas</a><a href="#presupuesto">Presupuesto</a><a href="#pendientes">Pendientes</a><a href="#explorar">Explorar</a><a href="#logistica">Logística</a>
   </nav>
 
   <section id="dias">
@@ -456,7 +485,7 @@ section{display:grid;gap:16px;min-width:0}
     <div class="sec-head"><h3>Pagos del 27 de noviembre</h3><p>Comprobantes de Produbanco con descripción «Pago Noviembre». Cada par enviado/recibido se cuenta como un solo pago.</p></div>
     <div class="box"><table class="sum"><thead><tr><th>Pago confirmado</th><th>USD</th></tr></thead><tbody>
 <tr><td>Visa Pichincha · 15:42</td><td>$1.488,08</td></tr><tr><td>Diners · 15:43</td><td>$1.275,97</td></tr><tr><td>Total de pagos únicos</td><td>$2.764,05</td></tr></tbody></table></div>
-    <p>Visa y Diners: pago de noviembre informado como realizado por el usuario y respaldado por comprobantes. No se descuentan estos pagos del subtotal de consumos posteriores al corte sin conocer su imputación. Mastercard: último corte de <b>$772,77</b>, vencimiento <b>2 diciembre</b>, según seguimiento previo; pago no confirmado. El usuario indicó que faltan aproximadamente <b>$85</b> para completar el corte: es dinero por reunir, no un nuevo consumo ni un saldo bancario verificado.</p>
+    <p>Visa y Diners: pagos de noviembre coinciden con los totales de sus estados y están respaldados por comprobantes. Mastercard: último corte verificado en PDF de <b>$772,77</b>, vencimiento <b>2 diciembre</b>; pago no confirmado. La proyección completa con cuotas y cargos anteriores no facturados está en el cajetín inicial. El usuario indicó que faltan aproximadamente <b>$85</b> para completar el corte: es dinero por reunir, no un nuevo consumo ni un saldo bancario verificado.</p>
     <div class="sec-head"><h3>Garantías y próximos pendientes</h3></div>
     <div class="box"><table class="sum"><thead><tr><th>Concepto</th><th>Estado</th></tr></thead><tbody>
       <tr><td>Caesars · garantía $400 dentro del cargo de $1.705,27</td><td>Devolución no confirmada</td></tr>
