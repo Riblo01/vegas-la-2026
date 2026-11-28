@@ -359,6 +359,18 @@ section{display:grid;gap:16px;min-width:0}
 <div class="wrap">
 
 
+  <section id="cierre-viaje" class="box" style="border:2px solid var(--ok);padding:clamp(16px,3vw,30px)">
+    <div class="eyebrow">Viaje terminado y pagado · actualizado 27 noviembre 2026</div>
+    <div class="sec-head"><h2>Total del viaje Las Vegas + Los Ángeles</h2><p>Regreso completado. Los gastos del viaje ya están pagados, según confirmación del usuario.</p></div>
+    <div class="tiles">
+      <div class="tile"><span class="eyebrow">Total registrado · los dos</span><b>$12.592,70</b><small>Vuelos, reservas, compras y gastos identificados del viaje. Excluye garantías reembolsables.</small></div>
+      <div class="tile"><span class="eyebrow">Efectivo gastado · incluido en el total</span><b>$300,00</b><small>Total de efectivo gastado en todo el viaje; reemplaza los registros parciales anteriores.</small></div>
+      <div class="tile"><span class="eyebrow">Pagos adicionales del viaje previstos</span><b>$0,00</b><small>Viaje cerrado y pagado. El costo del viaje se mantiene separado de la conciliación bancaria.</small></div>
+    </div>
+    <p class="lv-note">Total de gastos registrados, sin sumar otra vez los pagos de tarjetas ni las estimaciones del presupuesto original. Los ajustes bancarios posteriores se incorporarán cuando se confirmen.</p>
+  </section>
+
+  <details class="fold"><summary><span class="ft">Cortes de tarjetas · registro previo al cierre</span><span class="fs">Referencia histórica separada del costo total del viaje</span></summary><div class="fold-b">
   <section id="proximo-corte" class="box" style="border:2px solid var(--gold);padding:clamp(16px,3vw,30px);margin:0 0 24px">
     <div class="eyebrow">Tarjetas · actualizado 27 noviembre 2026</div>
     <div class="sec-head"><h2>Lo pendiente para diciembre</h2><p>Proyección de los próximos cortes alrededor del 15–18 de diciembre, con los correos disponibles hasta hoy. Incluye consumos fuera del viaje y cuotas vigentes. No es todavía el total facturado de diciembre.</p></div>
@@ -384,6 +396,8 @@ section{display:grid;gap:16px;min-width:0}
     <a class="lnk" href="#tarjetas">Ver detalle de avisos y pagos ↓</a>
   </section>
 
+  </div></details>
+
   <header class="ticket" aria-label="Resumen del viaje">
     <div class="ticket-main">
       <div class="eyebrow">Pablo y Dome · F1 · 4 shows · 2 parques · 17 al 25 nov 2026</div>
@@ -398,16 +412,16 @@ section{display:grid;gap:16px;min-width:0}
       <div class="clock" aria-live="off"><span>Ahora en Quito <b id="clk-q">10:23</b></span><span>En Las Vegas y Los Ángeles <b id="clk-pt">08:23</b></span><span>En el viaje: <b>Vegas/LA = Quito − 3 h</b> · Atlanta = Quito</span></div>
     </div>
     <div class="ticket-stub" aria-live="polite">
-      <div class="eyebrow">Presupuesto original del viaje</div>
-      <div class="stub-total" id="t-pp">$4.616</div>
-      <div class="stub-sub" id="t-two">Cada uno: $2.308</div>
-      <div class="stub-sub" id="t-split">Comprar antes $74 · gastar allá $4.542</div>
-      <div class="stub-sub" id="t-paid">Ya pagado $7.171 · viaje completo $11.787</div>
+      <div class="eyebrow">Total registrado del viaje · los dos</div>
+      <div class="stub-total" id="t-pp">$12.592,70</div>
+      <div class="stub-sub" id="t-two">Promedio por persona: $6.296,35</div>
+      <div class="stub-sub" id="t-split">Incluye $300,00 gastados en efectivo</div>
+      <div class="stub-sub" id="t-paid">Viaje terminado y pagado · garantías excluidas</div>
     </div>
   </header>
 
   <nav class="toc" aria-label="Secciones">
-    <a href="#proximo-corte">Próximo corte</a><a href="#dias">Días</a><a href="#mapas">Mapas</a><a href="#gastos-reales">Gastos reales</a><a href="#tarjetas">Tarjetas</a><a href="#presupuesto">Presupuesto</a><a href="#pendientes">Pendientes</a><a href="#explorar">Explorar</a><a href="#logistica">Logística</a>
+    <a href="#cierre-viaje">Total del viaje</a><a href="#proximo-corte">Cortes registrados</a><a href="#dias">Días</a><a href="#mapas">Mapas</a><a href="#gastos-reales">Gastos reales</a><a href="#tarjetas">Tarjetas</a><a href="#presupuesto">Presupuesto</a><a href="#pendientes">Pendientes</a><a href="#explorar">Explorar</a><a href="#logistica">Logística</a>
   </nav>
 
   <section id="dias">
@@ -565,7 +579,7 @@ section{display:grid;gap:16px;min-width:0}
     <p style="color:var(--muted);font-size:12px">Fuente: avisos de consumo, reversos y comprobantes recibidos en Outlook; seguimiento del usuario del 27 nov. No se publican mensajes completos, referencias bancarias, identificaciones ni enlaces privados al correo.</p>
   </section>
 
-  <section id="presupuesto">
+  <details class="fold" id="presupuesto"><summary><span class="ft">Presupuesto original · archivo</span><span class="fs">Simulación previa al viaje; no modifica el total registrado</span></summary><div class="fold-b">
     <div class="sec-head"><h2>Presupuesto original · referencia</h2><p id="sum-sub">Para los dos y 4 de 9 opcionales.</p></div>
   <div class="controls" aria-label="Ajustes del presupuesto">
     <div class="checks">
@@ -580,7 +594,7 @@ section{display:grid;gap:16px;min-width:0}
     <div class="tiles" id="savings"><div class="tile"><span class="eyebrow">Comprar esta semana</span><b>$74</b><small>Los dos. Seguro y eSIM</small></div><div class="tile"><span class="eyebrow">Llevar para allá</span><b>$4.542</b><small>Los dos. Saldos de hotel, comidas, Uber, resort fee e imprevistos. Mejor en tarjeta sin comisión por uso en el exterior</small></div><div class="tile"><span class="eyebrow">Por semana hasta el 17 nov</span><b>$1.319</b><small>Los dos, si se junta todo desde hoy, en 3,5 semanas</small></div><div class="tile"><span class="eyebrow">Por día en el viaje</span><b>$505</b><small>Los dos, promedio de gasto allá en 9 días</small></div></div>
     <div class="sec-head" style="margin-top:8px"><h3 style="font-size:17px">Cortes de la tarjeta</h3><p>Cuánto cae en cada estado de cuenta, según la fecha del cargo (cierre el día 15). Ya está contado arriba; acá solo se reparte por mes. Se actualiza con los ajustes y opcionales.</p></div>
     <div class="box"><table class="sum" id="card"><thead><tr><th>Concepto</th><th>Los dos</th></tr></thead><tbody><tr class="grp"><td colspan="2">Corte 15 de noviembre (compras hasta el 15)</td></tr><tr><td>Disneyland park hopper + Lightning Lane<small>Ya cargado</small></td><td>$708,00</td></tr><tr><td>Universal Express<small>Ya cargado</small></td><td>$579,90</td></tr><tr><td>Alesso + Martin Garrix en OMNIA<small>Ya cargado</small></td><td>$194,30</td></tr><tr><td>Seguro, eSIM de Dome<small>Comprar antes del viaje</small></td><td>$74</td></tr><tr><td>Omega Mart<small>Entrada con horario, comprar en los próximos días</small></td><td>$118</td></tr><tr class="tot"><td>Total corte 15 nov</td><td>$1.674</td></tr><tr class="grp"><td colspan="2">Corte 15 de diciembre (cargos del 16 nov al 15 dic)</td></tr><tr><td>Hoteles<small>Saldo Caesars $1.305,35 + Hampton $450,28 + resort fee</small></td><td>$1.982</td></tr><tr><td>Gastos del viaje<small>Comidas, Uber, entradas allá, propinas e imprevistos, si van a la tarjeta</small></td><td>$2.442</td></tr><tr class="tot"><td>Total corte 15 dic<small>Solo hoteles: $1.982. Sin compras, casino ni recargo por uso en el exterior</small></td><td>$4.424</td></tr></tbody></table></div>
-  </section>
+  </div></details>
 
   <section id="pendientes">
     <div class="sec-head"><h2>Pendientes antes de viajar</h2><p>Cinco puntos donde el plan actual puede fallar. Están ordenados por impacto.</p></div>
@@ -779,8 +793,8 @@ section{display:grid;gap:16px;min-width:0}
 
 </div>
 <div class="tripbar" id="tripbar" aria-live="polite"></div>
-<button class="lv-fab" id="lv-fab" type="button" aria-controls="lv-panel" aria-expanded="false" hidden=""><span>💲 Falta pagar</span><b id="lv-fab-n">$4.616</b><span class="lv-delta" id="lv-delta"></span></button>
-<aside class="lv-panel" id="lv-panel" aria-label="Presupuesto en vivo" hidden=""></aside>
+<button class="lv-fab" id="lv-fab" type="button" aria-controls="lv-panel" aria-expanded="false" hidden=""><span>Total del viaje</span><b id="lv-fab-n">$12.592,70</b><span class="lv-delta" id="lv-delta"></span></button>
+<aside class="lv-panel" id="lv-panel" aria-label="Total del viaje" hidden=""></aside>
 
 
 <script>
@@ -1475,10 +1489,6 @@ function U(p){ return __IMG[p] || p; }
 
   function renderTotals(){
     var c = costs();
-    document.getElementById("t-pp").textContent = fmt(c.total * 2);
-    document.getElementById("t-two").textContent = "Cada uno: " + fmt(c.total);
-    document.getElementById("t-paid").textContent = "Ya pagado " + fmt(PAID_TOTAL) + " · viaje completo " + fmt(PAID_TOTAL + c.total * 2);
-    document.getElementById("t-split").textContent = "Comprar antes " + fmt(c.before * 2) + " · gastar allá " + fmt(c.during * 2);
     function r(label, sub, two, cls){ return '<tr' + (cls ? ' class="' + cls + '"' : '') + '><td>' + label + (sub ? '<small>' + sub + '</small>' : '') + '</td><td>' + two + '</td></tr>'; }
     var rows = '<tr class="grp"><td colspan="2">Ya pagado (según la pizarra)</td></tr>';
     PAID.forEach(function(x){ rows += r(x.t, x.s, fmt2(x.v)); });
@@ -1540,45 +1550,13 @@ function U(p){ return __IMG[p] || p; }
   var lvPrev = null, lvTimer = null;
   function ideaAll(){ var out = []; IDEAS.forEach(function(g){ g.list.forEach(function(x){ out.push({x:x, city:g.city}); }); }); return out; }
   function renderLive(){
-    var c = costs(), falta = c.total * 2;
-    var ideas = ideaAll().filter(function(o){ return ideaSel[o.x.id]; });
-    var ideasSum = ideas.reduce(function(a, o){ return a + (o.x.est || 0); }, 0);
-    var grand = falta + ideasSum;
     var fab = document.getElementById("lv-fab"), panel = document.getElementById("lv-panel");
-    fab.hidden = false;
-    document.getElementById("lv-fab-n").textContent = fmt(grand);
-    if (lvPrev !== null && Math.round(grand) !== Math.round(lvPrev)) {
-      var d = grand - lvPrev, el = document.getElementById("lv-delta");
-      el.textContent = (d > 0 ? "+" : "−") + fmt(Math.abs(d)).replace("−", "");
-      el.classList.add("show"); clearTimeout(lvTimer); lvTimer = setTimeout(function(){ el.classList.remove("show"); }, 1600);
-    }
-    lvPrev = grand;
-    var optOn = OPTS.filter(isOn), optSum = optOn.reduce(function(a, it){ return a + amount(it) * 2; }, 0);
-    function row(a, b, cls){ return '<div class="lv-row' + (cls ? ' ' + cls : '') + '"><span>' + a + '</span><span>' + b + '</span></div>'; }
-    var h = '<div class="lv-head"><b>Presupuesto en vivo</b><button class="lv-x" type="button" data-lv="close" aria-label="Cerrar">✕</button></div>'
-      + '<div class="lv-big"><span>Falta pagar, los dos</span><strong>' + fmt(grand) + '</strong><small>' + fmt(grand / 2) + ' cada uno' + (ideasSum ? ' · incluye ideas estimadas' : '') + '</small></div>'
-      + '<div class="lv-rows">'
-      + row("Base del plan", fmt(falta - optSum * 1.1))
-      + row("Opcionales marcados (" + optOn.length + " de " + OPTS.length + ")", "+" + fmt(optSum * 1.1))
-      + (ideasSum || ideas.length ? row("Ideas marcadas (" + ideas.length + "), estimado", "+" + fmt(ideasSum)) : '')
-      + row("Ya pagado", fmt(PAID_TOTAL))
-      + row("Viaje completo", fmt(PAID_TOTAL + grand), "t")
-      + '</div>'
-      + (function(){ var k = cardCuts(); return '<div class="lv-rows"><div class="lv-h">Tarjeta</div>' + row("Corte 15 nov", fmt(k.nov)) + row("Corte 15 dic (todo con tarjeta)", fmt(k.decMax)) + '<span class="lv-note">Solo hoteles en diciembre: ' + fmt(k.decMin) + '. Ya incluido arriba.</span></div>'; })()
-      + '<div class="lv-h">Ajustes</div><ul class="lv-list">'
-      + '<li><label><input type="checkbox" data-lvx="x-night"' + (xNight ? ' checked' : '') + '><span>Noche extra en el Hampton (21 nov)</span><em>' + fmt(NIGHT) + '</em></label></li>'
-      + '<li><label><input type="checkbox" data-lvx="x-bag"' + (xBag ? ' checked' : '') + '><span>Maleta despachada para Dome</span><em>' + fmt(BAG) + '</em></label></li></ul>'
-      + '<div class="lv-h">Opcionales</div><ul class="lv-list">'
-      + OPTS.map(function(it){
-          var d = DAYS.filter(function(x){ return x.items.indexOf(it) >= 0; })[0], on = isOn(it);
-          return '<li><label><input type="checkbox" data-lvo="' + it.id + '"' + (on ? ' checked' : '') + '><span class="' + (on ? '' : 'off') + '">' + it.t + '<small>' + (d ? d.date : '') + ' · ' + it.h + '</small></span><em>' + fmt(amount(it) * 2) + '</em></label></li>';
-        }).join("") + '</ul>'
-      + '<div class="lv-h">Ideas marcadas</div>'
-      + (ideas.length ? '<ul class="lv-list">' + ideas.map(function(o){
-          return '<li><label><input type="checkbox" data-lvi="' + o.x.id + '" checked><span>' + o.x.n + '<small>' + o.city + ' · ' + o.x.cost + '</small></span><em>' + (o.x.est ? fmt(o.x.est) : 'gratis') + '</em></label></li>';
-        }).join("") + '</ul>' : '<p class="lv-note">Marcá "me interesa" en Explorar y se suman acá.</p>')
-      + '<p class="lv-note">Montos para los dos. Los totales suman 10% de imprevistos sobre opcionales y ajustes. Las ideas son estimadas e incluyen Uber; algunas reemplazan comidas que ya están en el plan, así que suman de más.</p>';
-    var keep = panel.scrollTop; panel.innerHTML = h; panel.scrollTop = keep;
+    fab.hidden = !panel.hidden;
+    document.getElementById("lv-fab-n").textContent = "$12.592,70";
+    panel.innerHTML = '<div class="lv-head"><b>Viaje terminado y pagado</b><button class="lv-x" type="button" data-lv="close" aria-label="Cerrar">✕</button></div>'
+      + '<div class="lv-big"><span>Total registrado · los dos</span><strong>$12.592,70</strong><small>Incluye $300,00 de efectivo. Excluye garantías reembolsables.</small></div>'
+      + '<div class="lv-row"><span>Pagos adicionales del viaje previstos</span><span>$0,00</span></div>'
+      + '<a class="lnk" href="#cierre-viaje">Ver total del viaje</a>';
   }
   function lvOpen(v){
     var panel = document.getElementById("lv-panel"), fab = document.getElementById("lv-fab");
